@@ -17,6 +17,7 @@ include_modules!(
     year_2024, day01, day02, day03, day04, day05, day06, day07, day08, day09, day10, day11, day12,
     day13, day14
 );
+include_modules!(year_2026, day01);
 
 pub struct Problem {
     year: u32,
@@ -90,6 +91,10 @@ impl Problem {
                 13 => &year_2024::day13::Code,
                 14 => &year_2024::day14::Code,
                 _ => panic!("Invalid day given for year 2024!"),
+            },
+            2026 => match self.day {
+                1 => &year_2026::day01::Code,
+                _ => panic!("Invalid day gien for the year 2026!"),
             },
             _ => panic!("The year {} is invalid!", self.year),
         }
